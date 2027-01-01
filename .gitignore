@@ -1,0 +1,5 @@
+node_modules/
+site/coverage/
+site/tests.html
+site/carga.html
+site/jest-html-reporters-attach/
